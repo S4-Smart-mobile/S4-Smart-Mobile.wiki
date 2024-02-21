@@ -1,5 +1,3 @@
-# Git conventions
-
 To manage/edit/update and/or delete code within this repository. One must make take into account certain considerations. To edit the contents contained within the 'main' branch one must create 'pull requests' to manage these changes. Another must review these edits.
 
 ## Branch naming conventions
